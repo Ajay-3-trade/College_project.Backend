@@ -12,8 +12,8 @@ namespace College_project.Application.Dtos
 
         public string Status { get; set; }
 
-        public string Course { get; set; }
+        public string Course { get; set; }  //ekjqqdjqgh
 
-        public int RecordedBy { get; set; }
+        public int RecordedBy { get; set; } //ydwegjfugewfewuyfgeuq
     }
 }
